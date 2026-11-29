@@ -61,7 +61,7 @@ The HR recruitment team is responsible for conducting interviews, evaluation can
 **Placeholders to fill:**
 | **Placeholder** | **Source** | **Example** |
 |---|---|---|
-| `[JOB_DESCRIPTION]` | Prompt 01 – Job Description Generator output | Retail Store Assistant job description |
+| `[JOB_DESCRIPTION]` | Prompt 01 – Job Description Generator output | Retail Store Assistant |
 | `[ESSENTIAL_REQUIREMENTS]` | Prompt 01 – Essential skills and qualifications section | Communication skills and customer service experience |
 | `[DESIRABLE_CRITERIA]` | Prompt 01 – Desirable skills section | Previous retail experience and POS system knowledge |
 | `[CANDIDATE_RESUME]` | Candidate application / Submitted resume | Resume containing employment history, qualifications and skills |
