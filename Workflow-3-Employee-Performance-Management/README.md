@@ -27,6 +27,6 @@ This section supports HR and managers in managing employee performance and profe
 ## Prompts
 | **File** | **Prompt** | **Status** |
 |---|---|---|
-| [Prompt-08-Performance-Feedback.md](https://github.com/sleotalu/HR-Prompt-Library/blob/303bbdf87da219218a5793195946a79ee18763b2/Workflow-3-Employee-Performance-Management/Prompt-08-Performance-Feedback.md) | P08 – Performance Feedback | 🔄 In progress |
-| [Prompt-09-Employee-Development-Plan.md](https://github.com/sleotalu/HR-Prompt-Library/blob/303bbdf87da219218a5793195946a79ee18763b2/Workflow-3-Employee-Performance-Management/Prompt-09-Employee-Development-Plan.md) | P09 – Employee Development Plan | 🔄 In progress |
-| [Prompt-10-Performance-Review-Summary.md](https://github.com/sleotalu/HR-Prompt-Library/blob/303bbdf87da219218a5793195946a79ee18763b2/Workflow-3-Employee-Performance-Management/Prompt-10-Performance-Review-Summary.md) | P10 – Performance Review Summary | 🔄 In progress |
+| [Prompt-08-Performance-Feedback.md](https://github.com/sleotalu/HR-Prompt-Library/blob/303bbdf87da219218a5793195946a79ee18763b2/Workflow-3-Employee-Performance-Management/Prompt-08-Performance-Feedback.md) | P08 – Performance Feedback | TESTED |
+| [Prompt-09-Employee-Development-Plan.md](https://github.com/sleotalu/HR-Prompt-Library/blob/303bbdf87da219218a5793195946a79ee18763b2/Workflow-3-Employee-Performance-Management/Prompt-09-Employee-Development-Plan.md) | P09 – Employee Development Plan | TESTED |
+| [Prompt-10-Performance-Review-Summary.md](https://github.com/sleotalu/HR-Prompt-Library/blob/303bbdf87da219218a5793195946a79ee18763b2/Workflow-3-Employee-Performance-Management/Prompt-10-Performance-Review-Summary.md) | P10 – Performance Review Summary | TESTED |
