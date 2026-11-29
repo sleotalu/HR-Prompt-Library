@@ -31,7 +31,7 @@ This section supports HR in managing the recruitment and selection process from 
 ## Prompts
 | **File** | **Prompt** | **Status** |
 |---|---|---|
-| [Prompt-01-Job-Description-Generator.md](https://github.com/sleotalu/HR-Prompt-Library/blob/f29baf6c582c49f286688224e9b6b717d52a9c6c/Workflow-1-Recruitment/Prompt-01-Job-Description.md) | P01 – Job Description Generator | 🔄 In progress |
-| [Prompt-02-Candidate-Screening.md](https://github.com/sleotalu/HR-Prompt-Library/blob/f29baf6c582c49f286688224e9b6b717d52a9c6c/Workflow-1-Recruitment/Prompt-02-Candidate-Screening.md) | P02 – Candidate Screening | 🔄 In progress |
-| [Prompt-03-Interview-Preparation.md](https://github.com/sleotalu/HR-Prompt-Library/blob/f29baf6c582c49f286688224e9b6b717d52a9c6c/Workflow-1-Recruitment/Prompt-03-Interview-Preparation.md) | P03 – Interview Preparation | 🔄 In progress |
-| [Prompt-04-Candidate-Communication.md](https://github.com/sleotalu/HR-Prompt-Library/blob/f29baf6c582c49f286688224e9b6b717d52a9c6c/Workflow-1-Recruitment/Prompt-04-Candidate-Communication.md) | P04 – Candidate Communication | 🔄 In progress |
+| [Prompt-01-Job-Description-Generator.md](https://github.com/sleotalu/HR-Prompt-Library/blob/f29baf6c582c49f286688224e9b6b717d52a9c6c/Workflow-1-Recruitment/Prompt-01-Job-Description.md) | P01 – Job Description Generator | TESTED |
+| [Prompt-02-Candidate-Screening.md](https://github.com/sleotalu/HR-Prompt-Library/blob/f29baf6c582c49f286688224e9b6b717d52a9c6c/Workflow-1-Recruitment/Prompt-02-Candidate-Screening.md) | P02 – Candidate Screening | TESTED |
+| [Prompt-03-Interview-Preparation.md](https://github.com/sleotalu/HR-Prompt-Library/blob/f29baf6c582c49f286688224e9b6b717d52a9c6c/Workflow-1-Recruitment/Prompt-03-Interview-Preparation.md) | P03 – Interview Preparation | TESTED |
+| [Prompt-04-Candidate-Communication.md](https://github.com/sleotalu/HR-Prompt-Library/blob/f29baf6c582c49f286688224e9b6b717d52a9c6c/Workflow-1-Recruitment/Prompt-04-Candidate-Communication.md) | P04 – Candidate Communication | TESTED |
