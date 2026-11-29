@@ -61,7 +61,7 @@ The HR recruitment team must review the findings and make all final recruitment 
 | **Placeholder** | **Source** | **Example** |
 |---|---|---|
 | `[CANDIDATE_RESUME]` | Candidate application / Submitted resume | Resume containing previous employment, qualifications and skills |
-| `[JOB_DESCRIPTION]` | Approved job advertisement / HR recruitment records | Retail Store Assistant job description |
+| `[JOB_DESCRIPTION]` | Approved job advertisement / HR recruitment records | Retail Store Assistant |
 | `[ESSENTIAL_REQUIREMENTS]` | Approved job description / Hiring Manager | Communication skills and customer service experience |
 | `[DESIRABLE_CRITERIA]` | Approved job description / Hiring Manager | Previous retail experience and POS system knowledge |
 | `[CANDIDATE_REFERENCE]` | Recruitment application tracking system | Applicant 001 |
